@@ -1,0 +1,162 @@
+{
+  "intro-oque": {
+    "titulo": "O que é acessibilidade digital?",
+    "texto": "Acessibilidade digital é o conjunto de práticas, técnicas e diretrizes que visam garantir que todas as pessoas, independentemente de suas habilidades físicas, sensoriais ou cognitivas, possam acessar, compreender e interagir com conteúdos e serviços digitais. Isso inclui sites, aplicativos, documentos eletrônicos e qualquer interface digital. O objetivo central é remover barreiras que possam dificultar ou impedir a navegação de pessoas com deficiência.\n\nEla abrange diferentes recursos e adaptações, como leitores de tela para pessoas cegas, legendas para vídeos destinados a pessoas surdas, navegação por teclado para quem não usa mouse, contraste de cores para pessoas com baixa visão ou daltonismo, entre outros. Ao aplicar princípios de acessibilidade desde o início do desenvolvimento, é possível criar experiências digitais mais universais e inclusivas.\n\nA acessibilidade digital está fundamentada em normas internacionais, como as Diretrizes de Acessibilidade para Conteúdo Web (WCAG), e também em legislações nacionais, como a Lei Brasileira de Inclusão (LBI). Essas normas orientam profissionais de tecnologia, comunicação e design a produzirem materiais acessíveis e, assim, promoverem uma web mais justa para todos."
+  },
+  "intro-importancia": {
+    "titulo": "Por que a acessibilidade é importante?",
+    "texto": "Acessibilidade digital é importante porque garante o direito de acesso à informação e aos serviços para milhões de pessoas com deficiência, promovendo equidade e cidadania. Na era digital, grande parte da vida acontece online — educação, trabalho, saúde, lazer, governo. Excluir alguém desse universo por falta de acessibilidade é negar participação social.\n\nAlém de um dever ético e humano, tornar ambientes digitais acessíveis também é uma exigência legal em muitos países. No Brasil, a LBI (Lei nº 13.146/2015) estabelece que a acessibilidade em ambientes digitais é obrigatória para órgãos públicos e empresas com grande volume de usuários. O não cumprimento pode resultar em processos judiciais, multas e exclusão de parte da população.\n\nA importância da acessibilidade digital também se reflete na diversidade de usuários. Pessoas com deficiência não são um grupo homogêneo: suas necessidades variam amplamente. Atender a essas necessidades significa criar soluções mais flexíveis, intuitivas e eficazes para todos, melhorando a usabilidade e a experiência de navegação inclusive para pessoas sem deficiência."
+  },
+  "intro-impactos": {
+    "titulo": "Impactos positivos da acessibilidade digital",
+    "texto": "A implementação da acessibilidade digital tem impactos extremamente positivos, especialmente no que diz respeito à inclusão social. Quando um site ou aplicativo é acessível, ele permite que pessoas com deficiência participem da vida digital de forma autônoma e digna. Isso fortalece a cidadania, amplia oportunidades de educação e trabalho e combate o isolamento social.\n\nOutro impacto relevante é o aumento do alcance de público. Ao tornar uma plataforma acessível, empresas e instituições passam a atingir um número maior de usuários, incluindo idosos, pessoas com deficiências temporárias ou permanentes e até mesmo usuários com baixa conexão ou dispositivos alternativos. Ou seja, acessibilidade é também uma estratégia de expansão e fidelização.\n\nPor fim, estar em conformidade com as leis de acessibilidade evita sanções jurídicas e mostra responsabilidade social. Organizações que priorizam a acessibilidade digital demonstram compromisso com a diversidade, os direitos humanos e a inovação. Isso fortalece a imagem institucional e contribui para uma internet mais ética, funcional e acolhedora para todos."
+  },
+  "2-1": {
+    "titulo": "Breve biografia de Tim Berners-Lee",
+    "texto": "Tim Berners-Lee é um físico e cientista da computação britânico, amplamente reconhecido como o inventor da World Wide Web. Nascido em 1955 em Londres, Berners-Lee estudou no Queen’s College, Universidade de Oxford, onde construiu seu primeiro computador com peças de uma televisão antiga. Em 1989, enquanto trabalhava no CERN, na Suíça, ele propôs um sistema de hipertexto para facilitar o compartilhamento de informações entre cientistas, dando origem ao que hoje conhecemos como a Web.\n\nSua proposta inicial incluía os conceitos fundamentais de URLs, HTTP e HTML — elementos ainda hoje centrais na estrutura da internet. Em 1991, a primeira página web foi colocada no ar, marcando o início da revolução digital. Diferentemente de outros inventores, Tim Berners-Lee decidiu não patentear sua criação, garantindo que a Web pudesse crescer de forma aberta, gratuita e colaborativa.\n\nAo longo dos anos, Berners-Lee tem sido um defensor ativo da liberdade, da privacidade e da inclusão na internet. Ele fundou a World Wide Web Foundation e é diretor do W3C (World Wide Web Consortium), organização que lidera o desenvolvimento de padrões para a Web. Seu trabalho continua focado na criação de uma Web mais justa, acessível e democrática para todos."
+  },
+  "2-2": {
+    "titulo": "A criação da World Wide Web e a visão de inclusão",
+    "texto": "A World Wide Web foi criada por Tim Berners-Lee com a intenção de ser um espaço aberto, onde qualquer pessoa pudesse acessar e compartilhar informações. Desde o início, sua proposta era construir uma rede global de conhecimento, acessível por meio de hipertextos e navegadores. Essa visão era fundamentalmente inclusiva: permitir que todos, independentemente de localização ou background técnico, pudessem usufruir da nova tecnologia.\n\nNo entanto, com o crescimento exponencial da Web, surgiram também barreiras de acesso, especialmente para pessoas com deficiência. Tim Berners-Lee reconheceu que, para que a Web cumprisse sua função social, ela precisava ser universal — acessível a todos, em todos os dispositivos, com qualquer tipo de limitação. Isso tornou a acessibilidade uma prioridade ética e técnica dentro da evolução da internet.\n\nA visão de inclusão de Berners-Lee se traduz no princípio de que \"o poder da Web está em sua universalidade\". Isso significa que o acesso deve ser garantido a todos, independentemente de suas capacidades físicas ou cognitivas. Esse compromisso com a equidade é o que motivou a criação de iniciativas como a Web Accessibility Initiative (WAI), vinculada ao W3C."
+  },
+  "2-3": {
+    "titulo": "O papel do W3C e a iniciativa Web Accessibility Initiative (WAI)",
+    "texto": "O W3C (World Wide Web Consortium), fundado por Tim Berners-Lee em 1994, é a principal organização responsável por definir os padrões da Web. Com uma abordagem colaborativa e internacional, o consórcio reúne especialistas, empresas, governos e universidades para desenvolver tecnologias abertas, que garantam o bom funcionamento e a evolução da internet. Um dos seus pilares fundamentais é a promoção da acessibilidade.\n\nDentro do W3C, foi criada a Web Accessibility Initiative (WAI), um grupo dedicado exclusivamente à acessibilidade digital. A WAI desenvolve diretrizes, ferramentas e recursos para ajudar desenvolvedores, designers e empresas a criar conteúdos acessíveis. As Diretrizes de Acessibilidade para Conteúdo Web (WCAG) são o principal resultado desse trabalho e hoje são referência mundial para acessibilidade na Web.\n\nA atuação do W3C e da WAI vai além da produção de documentos técnicos: eles também promovem capacitação, engajamento global e articulação com governos e organizações. Graças a essas iniciativas, a acessibilidade digital se consolidou como parte integrante dos padrões web, tornando possível construir uma internet que respeite a diversidade e atenda às necessidades de todos os usuários."
+  },
+  "3-1": {
+    "titulo": "Deficiência visual total (cegueira)",
+    "texto": "A deficiência visual total, conhecida popularmente como cegueira, refere-se à condição em que a pessoa não possui percepção alguma de luz ou imagens visuais. Isso pode ocorrer desde o nascimento ou ser adquirida ao longo da vida devido a doenças, acidentes ou condições genéticas. Pessoas cegas dependem de outros sentidos, como a audição e o tato, para interagir com o mundo ao seu redor.\n\nNo contexto digital, a cegueira apresenta desafios específicos para a navegação na internet, já que o conteúdo visual tradicional — imagens, vídeos, interfaces gráficas — não pode ser interpretado diretamente. Para superar essas barreiras, ferramentas como leitores de tela são fundamentais, pois transformam o texto em áudio ou em braile, possibilitando o acesso às informações e interações digitais.\n\nGarantir que os sites e aplicativos sejam compatíveis com essas tecnologias assistivas é essencial para a inclusão das pessoas cegas no ambiente online. Isso envolve cuidados na estruturação do código, na descrição das imagens com textos alternativos e na navegação clara e consistente, respeitando os padrões de acessibilidade."
+  },
+  "3-2": {
+    "titulo": "Baixa visão",
+    "texto": "A baixa visão é uma condição em que a pessoa possui alguma capacidade visual, mas com limitações significativas que dificultam a realização de tarefas cotidianas sem auxílio. Pode envolver visão embaçada, campo visual reduzido, dificuldade para enxergar cores ou para distinguir detalhes, mesmo com o uso de óculos ou lentes corretivas.\n\nPara usuários com baixa visão, navegar na internet pode ser frustrante quando o conteúdo não oferece recursos adequados, como contraste de cores, tamanho ajustável de fontes, zoom responsivo e layouts simples. A falta desses cuidados pode causar cansaço visual e até impedir o acesso completo a informações importantes.\n\nPor isso, o design acessível deve contemplar opções que facilitem a leitura e a interação para pessoas com baixa visão. Isso inclui usar cores contrastantes, permitir o aumento do texto sem perder a formatação, e evitar elementos visuais que confundam ou prejudiquem a clareza do conteúdo."
+  },
+  "3-3": {
+    "titulo": "Tipos de daltonismo (protanopia, deuteranopia, tritanopia)",
+    "texto": "O daltonismo é uma condição visual que afeta a percepção das cores, causada pela alteração ou ausência de certos tipos de cones na retina, responsáveis pela distinção das cores. Existem diferentes tipos de daltonismo, entre os quais destacam-se a protanopia, deuteranopia e tritanopia, que afetam respectivamente a percepção do vermelho, do verde e do azul.\n\nNa protanopia, a pessoa tem dificuldade em perceber tons vermelhos, o que pode fazer com que essas cores apareçam mais escuras ou até confusas com outras tonalidades. A deuteranopia é a forma mais comum de daltonismo e afeta a percepção do verde, confundindo-o com vermelho ou marrom. Já a tritanopia, mais rara, impacta a visão do azul, tornando difícil distinguir entre azul e amarelo.\n\nPara a navegação na web, essas alterações podem dificultar a compreensão de gráficos, botões, textos e elementos visuais que usam cores específicas para transmitir informações. Por isso, o uso de combinações de cores acessíveis, contrastes adequados e sinais não visuais, como ícones ou textos explicativos, é fundamental para garantir uma experiência inclusiva."
+  },
+  "3-4": {
+    "titulo": "Como as deficiências impactam o uso da internet",
+    "texto": "As deficiências visuais impactam diretamente a forma como os usuários acessam e interagem com conteúdos digitais. Enquanto pessoas sem limitações visuais navegam por meio da visão e podem interpretar rapidamente imagens, cores e layouts, aqueles com deficiência visual dependem de recursos especiais e adaptações para compreender e utilizar as informações online.\n\nSem acessibilidade adequada, essas pessoas enfrentam barreiras como conteúdos invisíveis a leitores de tela, botões sem descrição, contrastes insuficientes, navegação complexa ou elementos visuais que não são interpretados corretamente por suas ferramentas assistivas. Isso limita o acesso à educação, ao trabalho, ao comércio eletrônico e a serviços essenciais.\n\nPor isso, a implementação de práticas de acessibilidade digital não é apenas uma questão técnica, mas uma necessidade social que visa garantir igualdade de oportunidades, autonomia e inclusão digital para todos, independentemente das suas capacidades visuais."
+  },
+  "4-1": {
+    "titulo": "O que é WCAG (Web Content Accessibility Guidelines)?",
+    "texto": "As WCAG, ou Diretrizes de Acessibilidade para Conteúdo Web, são um conjunto de recomendações internacionais criadas para orientar desenvolvedores e designers na construção de conteúdos digitais acessíveis a todos os usuários, incluindo pessoas com deficiências. Desenvolvidas pelo W3C por meio da iniciativa WAI (Web Accessibility Initiative), as WCAG estabelecem padrões técnicos para que sites, aplicativos e documentos online possam ser usados de forma eficiente por qualquer pessoa.\n\nEssas diretrizes são elaboradas com base em pesquisas, testes e colaborações com especialistas em acessibilidade e usuários reais, visando promover uma internet inclusiva. A adoção das WCAG ajuda a eliminar barreiras, facilitando o acesso à informação, navegação e interação, independentemente das limitações físicas, sensoriais ou cognitivas dos usuários.\n\nAlém de serem uma referência técnica mundial, as WCAG influenciam legislações e políticas públicas em diversos países, tornando-se um padrão fundamental para garantir conformidade legal e responsabilidade social nas organizações que atuam no meio digital."
+  },
+  "4-2": {
+    "titulo": "Principais princípios WCAG (POUR: Perceptível, Operável, Compreensível, Robusto)",
+    "texto": "As diretrizes WCAG são estruturadas em quatro princípios fundamentais, conhecidos pela sigla POUR: Perceptível, Operável, Compreensível e Robusto. Cada princípio representa uma dimensão essencial para que o conteúdo digital seja acessível e utilizável por todas as pessoas.\n\nO princípio Perceptível refere-se à necessidade de apresentar a informação de forma que possa ser percebida por qualquer sentido humano, especialmente visão e audição. Isso inclui fornecer alternativas textuais para imagens, legendas em vídeos e opções de contraste adequado, para garantir que o conteúdo seja visível e compreensível.\n\nJá o princípio Operável exige que a interface e a navegação possam ser usadas por qualquer pessoa, incluindo quem utiliza teclado ou tecnologias assistivas. Isso implica garantir que todos os elementos interativos sejam acessíveis e que o tempo para realizar ações seja suficiente. O princípio Compreensível destaca que as informações e o funcionamento do site devem ser claros e fáceis de entender, evitando ambiguidades e facilitando o aprendizado. Por fim, Robusto significa que o conteúdo deve ser compatível com diferentes navegadores e tecnologias assistivas, garantindo sua longevidade e usabilidade em múltiplas plataformas."
+  },
+  "4-3": {
+    "titulo": "Níveis de conformidade (A, AA, AAA)",
+    "texto": "As WCAG definem três níveis de conformidade que indicam o grau de acessibilidade de um conteúdo digital: A, AA e AAA. Esses níveis funcionam como metas progressivas, cada um adicionando requisitos mais rigorosos para garantir maior inclusão.\n\nO nível A é o mais básico e representa os requisitos mínimos essenciais para que uma página seja minimamente acessível. Atender a esse nível ajuda a evitar barreiras graves que impedem o acesso, mas não cobre todos os aspectos de usabilidade e experiência do usuário.\n\nO nível AA é considerado o padrão recomendado para a maioria dos sites e aplicações, pois contempla melhorias significativas em usabilidade e acessibilidade, como contraste de cores adequado e navegação consistente. Muitas legislações, inclusive no Brasil, exigem conformidade mínima em AA para sites públicos e privados.\n\nJá o nível AAA é o mais rigoroso, destinado a atender a necessidades específicas e mais complexas de acessibilidade. Embora seja ideal, esse nível é opcional e pode não ser viável para todos os projetos devido à sua complexidade. Porém, buscar níveis mais altos promove uma internet ainda mais inclusiva."
+  },
+  "4-4": {
+    "titulo": "Exemplos práticos",
+    "texto": "Um exemplo prático de aplicação das WCAG é a utilização de textos alternativos (alt text) em imagens. Essa prática permite que leitores de tela descrevam imagens para pessoas cegas, garantindo que elas compreendam o conteúdo visual da página. Outro exemplo é a implementação de legendas em vídeos, que beneficiam não só pessoas surdas, mas também usuários em ambientes silenciosos ou com dificuldades de compreensão auditiva.\n\nAlém disso, garantir que todos os elementos interativos, como botões e links, possam ser acessados e ativados via teclado é fundamental para pessoas com mobilidade reduzida que não usam mouse. Ajustar o contraste entre texto e fundo também é uma medida simples, mas eficaz, para melhorar a leitura para usuários com baixa visão ou daltonismo.\n\nEsses exemplos ilustram como pequenos cuidados e ajustes podem transformar a experiência digital, tornando-a mais inclusiva e acessível, impactando positivamente um grande número de usuários."
+  },
+  "5-1": {
+    "titulo": "Lei Brasileira de Inclusão (Lei nº 13.146/2015)",
+    "texto": "A Lei Brasileira de Inclusão, também conhecida como Estatuto da Pessoa com Deficiência, foi sancionada em 2015 e representa um marco importante para a garantia dos direitos das pessoas com deficiência no Brasil. Entre suas diversas disposições, a lei estabelece a obrigatoriedade da acessibilidade em meios digitais, garantindo que sites, sistemas e plataformas estejam preparados para atender a todos os usuários.\n\nA LBI assegura o direito à igualdade de oportunidades, impedindo qualquer forma de discriminação ou exclusão digital. Sua aplicação inclui órgãos públicos, empresas e instituições que devem adaptar seus serviços para serem acessíveis, promovendo a inclusão social e a autonomia das pessoas com deficiência.\n\nAlém de definir direitos, a lei prevê penalidades para quem descumprir suas normas, estimulando a adoção efetiva de medidas de acessibilidade. Dessa forma, a LBI funciona como um instrumento legal que fortalece a construção de uma sociedade mais justa e inclusiva."
+  },
+  "5-2": {
+    "titulo": "Decreto nº 9.451/2018",
+    "texto": "O Decreto nº 9.451, publicado em 2018, regulamenta a implementação da acessibilidade digital nos órgãos e entidades da administração pública federal direta, autárquica e fundacional. Ele detalha as exigências para que os sites e sistemas públicos sejam acessíveis, com base nas diretrizes das WCAG.\n\nEsse decreto reforça a responsabilidade dos gestores públicos em promover a acessibilidade, definindo prazos, padrões técnicos e mecanismos de fiscalização. A medida visa assegurar que o acesso a serviços governamentais digitais seja universal, beneficiando pessoas com diferentes tipos de deficiência.\n\nAlém disso, o decreto orienta sobre a capacitação de servidores e a necessidade de monitoramento contínuo, garantindo a manutenção da acessibilidade e o atendimento eficiente às demandas da população."
+  },
+  "5-3": {
+    "titulo": "Marco Civil da Internet",
+    "texto": "O Marco Civil da Internet, instituído pela Lei nº 12.965/2014, é um conjunto de princípios, garantias, direitos e deveres para o uso da internet no Brasil. Embora não trate exclusivamente de acessibilidade, ele estabelece fundamentos importantes, como a garantia do acesso à rede e a proteção da privacidade e liberdade de expressão.\n\nNo contexto da acessibilidade, o Marco Civil destaca a importância de assegurar que todos tenham acesso igualitário à internet, o que inclui a adaptação de serviços digitais para pessoas com deficiência. Essa norma contribui para a construção de uma internet mais democrática, onde a exclusão por limitações técnicas ou sociais seja minimizada.\n\nAlém disso, o Marco Civil reforça a responsabilidade dos provedores de internet e dos provedores de aplicações em adotar práticas que favoreçam a inclusão digital, promovendo um ambiente online seguro, aberto e acessível a todos."
+  },
+  "5-4": {
+    "titulo": "Responsabilidades e penalidades",
+    "texto": "As leis brasileiras vinculadas à acessibilidade digital definem claramente as responsabilidades de órgãos públicos, empresas e desenvolvedores no cumprimento das normas. É obrigatório que plataformas digitais sejam projetadas e mantidas com recursos que garantam o acesso a todas as pessoas, independentemente de suas limitações.\n\nO descumprimento dessas normas pode acarretar penalidades, que vão desde advertências e multas até processos administrativos e judiciais. Além das sanções legais, organizações que não investem em acessibilidade correm o risco de sofrer danos à reputação e perder o acesso a determinados mercados ou contratos públicos.\n\nPortanto, a responsabilidade social e legal exige que a acessibilidade seja integrada desde o planejamento até a manutenção contínua dos serviços digitais, promovendo inclusão e evitando prejuízos institucionais e sociais."
+  },
+  "6-1": {
+    "titulo": "O que é ARIA e por que usar?",
+    "texto": "ARIA (Accessible Rich Internet Applications) é um conjunto de atributos que ajudam a tornar conteúdos dinâmicos e widgets acessíveis para pessoas com deficiências. Usar ARIA permite que tecnologias assistivas interpretem corretamente componentes complexos, melhorando a navegação e interação."
+  },
+  "6-2": {
+    "titulo": "Principais atributos ARIA",
+    "texto": "Entre os atributos mais usados estão:\n- <strong>aria-label</strong>: fornece um rótulo acessível para elementos que não possuem texto visível.\n- <strong>aria-hidden</strong>: indica se um elemento deve ser ignorado por tecnologias assistivas.\n- <strong>aria-live</strong>: informa se uma região da página será atualizada dinamicamente, para que leitores de tela anunciem mudanças.\n- <strong>aria-role</strong>: define o papel do elemento na interface, como botão, diálogo, menu, etc."
+  },
+  "6-3": {
+    "titulo": "Boas práticas no uso de ARIA",
+    "texto": "Use atributos ARIA para complementar, nunca substituir elementos HTML nativos que já possuem semântica acessível.\nMantenha os atributos atualizados dinamicamente quando o conteúdo mudar.\nEvite usar ARIA de forma incorreta, pois isso pode confundir leitores de tela e prejudicar a experiência do usuário."
+  },
+  "6-4": {
+    "titulo": "Exemplos práticos",
+    "texto": "Exemplo 1: Um botão com ícone, mas sem texto visível:\n\n&lt;button aria-label=\"Enviar mensagem\"&gt;\n  &lt;i class=\"icone-envelope\"&gt;&lt;/i&gt;\n&lt;/button&gt;\n\nExemplo 2: Esconder um elemento do leitor de tela:\n\n&lt;div aria-hidden=\"true\"&gt;Este conteúdo será ignorado por leitores de tela&lt;/div&gt;\n\nExemplo 3: Área que informa atualizações dinâmicas:\n\n&lt;div aria-live=\"polite\"&gt;Nova mensagem recebida&lt;/div&gt;\n\nEsses exemplos mostram como os atributos ARIA podem melhorar a experiência de navegação para usuários que utilizam leitores de tela ou outras tecnologias assistivas."
+  },
+  "7-1": {
+    "titulo": "Uso correto de HTML semântico",
+    "texto": "O HTML semântico utiliza tags que descrevem o significado do conteúdo, como headings (h1, h2...), listas (ul, ol), e landmarks (header, nav, main, footer). Isso melhora a acessibilidade, pois tecnologias assistivas conseguem interpretar melhor a estrutura da página."
+  },
+  "7-2": {
+    "titulo": "Texto alternativo em imagens (alt text)",
+    "texto": "O texto alternativo (atributo alt) em imagens descreve o conteúdo visual para leitores de tela. Ele deve ser claro e conciso, transmitindo a informação essencial da imagem para usuários com deficiência visual."
+  },
+  "7-3": {
+    "titulo": "Contraste de cores e tipografia acessível",
+    "texto": "Contrastes adequados entre texto e fundo garantem que o conteúdo seja legível para pessoas com baixa visão ou daltonismo. Além disso, o uso de tipografia legível, com tamanho e espaçamento adequados, facilita a leitura para todos os usuários."
+  },
+  "7-4": {
+    "titulo": "Navegação por teclado",
+    "texto": "Garantir que toda a navegação do site seja possível usando apenas o teclado é fundamental para pessoas com mobilidade reduzida. Isso inclui foco visível, ordem lógica dos elementos e ativação de links e botões via teclado."
+  },
+  "7-5": {
+    "titulo": "Tempo e animações",
+    "texto": "Evitar animações rápidas ou intermitentes que possam causar desconforto ou desencadear crises em pessoas com epilepsia fotosensível. Oferecer controles para pausar, parar ou reduzir animações também é uma boa prática."
+  },
+  "8-1": {
+    "titulo": "Validador WAVE",
+    "texto": "O Validador WAVE é uma ferramenta online que analisa páginas web e identifica problemas de acessibilidade, mostrando visualmente onde ocorrem erros ou avisos. É muito utilizado para diagnósticos rápidos e eficientes."
+  },
+  "8-2": {
+    "titulo": "Lighthouse (Google Chrome)",
+    "texto": "O Lighthouse é uma ferramenta integrada no Google Chrome que realiza auditorias de desempenho, SEO e acessibilidade. Ele gera relatórios detalhados indicando pontos de melhoria para tornar o site mais acessível."
+  },
+  "8-3": {
+    "titulo": "Axe (extensão)",
+    "texto": "A extensão Axe é uma ferramenta de análise de acessibilidade que pode ser integrada a navegadores e ambientes de desenvolvimento. Ela identifica falhas e sugere correções, ajudando desenvolvedores a construir sites mais inclusivos."
+  },
+  "8-4": {
+    "titulo": "NVDA e JAWS (leitores de tela)",
+    "texto": "NVDA e JAWS são leitores de tela populares que transformam o conteúdo digital em áudio para pessoas cegas ou com baixa visão. Testar sites com essas ferramentas garante que o conteúdo seja acessível para esses usuários."
+  },
+  "8-5": {
+    "titulo": "Como interpretar resultados e corrigir erros",
+    "texto": "Interpretar os resultados das ferramentas de teste de acessibilidade é fundamental para identificar as falhas mais críticas e prioritárias. Corrigir esses erros envolve ajustar código, melhorar textos alternativos, garantir navegação adequada e seguir as melhores práticas recomendadas pelas diretrizes WCAG."
+  },
+  "9-1": {
+    "titulo": "Acessibilidade em aplicativos móveis",
+    "texto": "A acessibilidade em aplicativos móveis é fundamental para garantir que pessoas com diferentes tipos de deficiência possam usar os dispositivos de forma eficiente e confortável. Isso inclui o uso de recursos nativos dos sistemas operacionais, como leitores de tela, ajustes de contraste, opções de zoom e controle por voz. Desenvolvedores devem seguir diretrizes específicas para acessibilidade móvel, garantindo que interfaces sejam navegáveis, intuitivas e compatíveis com tecnologias assistivas."
+  },
+  "9-2": {
+    "titulo": "Legendas e audiodescrição em vídeos",
+    "texto": "A inclusão de legendas em vídeos é essencial para pessoas surdas ou com deficiência auditiva, permitindo o entendimento do conteúdo falado. A audiodescrição, por sua vez, oferece uma narração adicional para pessoas cegas ou com baixa visão, descrevendo elementos visuais importantes que não são captados apenas pelo áudio. Esses recursos tornam o conteúdo multimídia acessível a um público mais amplo, promovendo a inclusão e melhorando a experiência para todos os usuários."
+  },
+  "9-3": {
+    "titulo": "Documentos acessíveis (PDF, Word)",
+    "texto": "Documentos digitais devem ser criados e formatados para garantir acessibilidade, independentemente do formato, como PDF ou Word. Isso inclui o uso de estilos para títulos, textos alternativos para imagens, estrutura lógica de leitura, e a garantia de que o documento possa ser interpretado corretamente por leitores de tela. Ferramentas específicas permitem verificar e corrigir problemas de acessibilidade em documentos, facilitando a comunicação inclusiva em ambientes acadêmicos, corporativos e públicos."
+  },
+  "9-4": {
+    "titulo": "Padrões para acessibilidade em apps",
+    "texto": "Existem padrões e diretrizes específicas para desenvolvimento acessível de aplicativos, como as recomendações do WCAG adaptadas para ambientes móveis e as diretrizes do sistema operacional (Android Accessibility Guidelines, Apple’s Human Interface Guidelines). Seguir esses padrões ajuda a garantir que apps sejam utilizáveis por pessoas com diferentes necessidades, promovendo igualdade de acesso e melhorando a experiência do usuário."
+  },
+  "10-1": {
+    "titulo": "Sensibilização de equipes e stakeholders",
+    "texto": "Para que a acessibilidade seja efetiva, é essencial sensibilizar todas as pessoas envolvidas no projeto, desde desenvolvedores até gestores e demais stakeholders. Isso garante o compromisso e o entendimento da importância da inclusão digital, promovendo uma cultura que valoriza a diversidade e a igualdade de acesso."
+  },
+  "10-2": {
+    "titulo": "Inclusão de pessoas com deficiência no desenvolvimento",
+    "texto": "Incluir pessoas com deficiência nos processos de desenvolvimento e testes é fundamental para identificar necessidades reais e validar soluções acessíveis. Essa prática contribui para a criação de produtos mais inclusivos, que atendam a um público diverso e ampliem a usabilidade."
+  },
+  "10-3": {
+    "titulo": "Testes com usuários reais",
+    "texto": "Realizar testes de usabilidade com pessoas que têm deficiências reais é uma das melhores formas de garantir que o produto digital funcione adequadamente para todos. Esses testes revelam barreiras que ferramentas automáticas podem não detectar e fornecem feedback valioso para melhorias contínuas."
+  },
+  "10-4": {
+    "titulo": "Educação contínua e atualização",
+    "texto": "A acessibilidade é uma área em constante evolução, com novas tecnologias e normas surgindo regularmente. Investir em educação contínua e atualização da equipe é crucial para manter os produtos digitais acessíveis e alinhados às melhores práticas do mercado."
+  }
+}
